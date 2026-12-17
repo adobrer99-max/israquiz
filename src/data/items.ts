@@ -97,7 +97,9 @@ const RAW: Row[] = [
   ["A4", "A", 1, "Jewish civilian settlement in the Gaza Strip should be permitted to resume.", "NDDN-AADDDDDD"],
   A5_ROWS[A5_VARIANT],
   ["A6", "A", -1, "The Palestinian Authority should be given a governing role in post-war Gaza.", "D-ND-DDDADAAA"],
-  ["A7", "A", 1, "Settlement construction in the West Bank should continue to expand.", "ANDNAAANDNDDD"],
+  // UTJ back to N on 17 December 2026: the ynet survey it was moved to A on has
+  // no written answer from UTJ, only ynet's own summary (see CODING_NOTES).
+  ["A7", "A", 1, "Settlement construction in the West Bank should continue to expand.", "ANDNNAANDNDDD"],
   // Was "the state should vigorously enforce the law against...". The
   // intensifier made the disagreeing side sound like it was endorsing
   // lawlessness, which fails §5's both-sides test; but simply deleting it left

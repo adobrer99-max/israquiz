@@ -68,6 +68,7 @@ export const STATUS = {
 
 export const SOURCES: [string, string][] = [
   ["Central Elections Committee final results (Times of Israel)", "https://www.timesofisrael.com/liveblog_entry/central-elections-committee-publishes-final-election-results-knesset-to-be-sworn-in-nov-10/"],
+  ["Elected members in list order (Central Elections Committee results memorandum)", "https://www.gov.il/BlobFolder/generalpage/mandates/he/Memorandum%20-%20Results%20of%20the%2026th%20Knesset%20Elections.pdf"],
   ["Votes below the threshold (Ynet)", "https://www.ynetnews.com/article/sjjh87gtmg"],
   ["Gantz withdraws (Times of Israel)", "https://www.timesofisrael.com/liveblog_entry/gantz-pulls-out-of-election-race-eight-days-ahead-of-vote/"],
   ["Coalition consultations (ABC News)", "https://www.abc.net.au/news/2026-11-06/israel-president-coalition-talks/107353572"],
