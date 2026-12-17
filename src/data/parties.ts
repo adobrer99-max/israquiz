@@ -65,7 +65,7 @@ export const PARTIES: Record<PartyCode, Party> = {
   },
   SHS: { name: "Shas", lead: "Deri", color: "#5B3E96", bloc: "pro", ballot: true },
   UTJ: {
-    name: "United Torah Judaism", lead: "Goldknopf", color: "#2E2E2E", bloc: "pro", ballot: true,
+    name: "United Torah Judaism", lead: "Asher", color: "#2E2E2E", bloc: "pro", ballot: true,
     note: "Degel HaTorah + Agudat Yisrael.",
   },
   OTZ: { name: "Otzma Yehudit", lead: "Ben Gvir", color: "#6E1F16", bloc: "pro", ballot: true },

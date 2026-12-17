@@ -5,13 +5,17 @@
    auditable rather than merely visible.
    ============================================================ */
 
-export const VERSION = "v0.5.6 — results";
-export const VERSION_DATE = "9 November 2026";
+export const VERSION = "v0.5.7 — results";
+export const VERSION_DATE = "17 December 2026";
 
 /** What changed for someone coming back, newest first. The start screen shows the first one.
  *  Add an entry whenever a statement, a coding or the results change, in a sentence a
  *  returning respondent can act on; the full reasoning goes in CODING_NOTES. */
 export const UPDATES: { date: string; text: string }[] = [
+  {
+    date: "17 Dec",
+    text: "UTJ's list leader is Asher, per the Central Elections Committee; UTJ's settlement answer (A7) is back to neutral, because the ynet piece had no UTJ answer.",
+  },
   {
     date: "9 Nov",
     text: "Eisenkot given the first mandate to form a government; status updated.",
@@ -60,7 +64,7 @@ export const CODING_NOTES: Note[] = [
   },
   {
     items: "November scan, third pass · UTJ, Shas, Otzma Yehudit",
-    issue: "From Hediot's party pages, pre-election evidence only. Shas moves E3 from D to A, since it would keep removing import barriers on food and cosmetics and cut regulation (Israel Hayom questionnaire, 17 September). It moves E7 from D to N: MK Azoulay said he would privatise or close the Israel Land Authority, which undercuts the D without being a party line. UTJ moves A7 from N to A on its written ynet answer, given by Goldknopf, to strengthen settlement in the homeland areas. Degel HaTorah's view on settlement is not recorded, and A3 stays '-' because Degel voted against the sovereignty bill. Otzma Yehudit moves E3, E6 and E7 from N to '-', and B1 with them (so too the drafted B15). Hediot found no position on taxes, wages, economic policy in general or the haredi draft, so N there was silence, not equivocation. The same rule moved UTJ's security block in the first pass. Ra'am's page changed nothing: it found no position on enlistment, Shabbat, kashrut or marriage, which is what its '-' cells already say.",
+    issue: "From Hediot's party pages, pre-election evidence only. Shas moves E3 from D to A, since it would keep removing import barriers on food and cosmetics and cut regulation (Israel Hayom questionnaire, 17 September). It moves E7 from D to N: MK Azoulay said he would privatise or close the Israel Land Authority, which undercuts the D without being a party line. UTJ moves A7 from N to A on its written ynet answer, given by Goldknopf, to strengthen settlement in the homeland areas. Checked on 17 December 2026, and A7 is back to N. UTJ's 2026 list is led by Asher, so Goldknopf's words are only a lead (rules 35 and 37). The ynet piece (Yedioth Ahronoth and ynet's survey of the parties on Judea and Samaria, 28 September) has no written answer from UTJ. Its UTJ section is ynet's own summary: the party's views are divided, Goldknopf has attended settlement events, and neither half has a plan for the West Bank. The Goldknopf line stays here as a lead. Degel HaTorah's view on settlement is not recorded, and A3 stays '-' because Degel voted against the sovereignty bill. Otzma Yehudit moves E3, E6 and E7 from N to '-', and B1 with them (so too the drafted B15). Hediot found no position on taxes, wages, economic policy in general or the haredi draft, so N there was silence, not equivocation. The same rule moved UTJ's security block in the first pass. Ra'am's page changed nothing: it found no position on enlistment, Shabbat, kashrut or marriage, which is what its '-' cells already say.",
   },
   {
     items: "November scan, second pass · six more cells",
